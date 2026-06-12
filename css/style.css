@@ -1,0 +1,101 @@
+/* =========================
+   ESTILOS GERAIS
+========================= */
+
+body {
+    background-color: #f8f9fa;
+    color: #212529;
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Faz o conteúdo ocupar o espaço disponível */
+main {
+    flex: 1;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.display-4,
+.display-5 {
+    color: #0d6efd;
+}
+
+/* =========================
+   CARDS
+========================= */
+
+.card {
+    border: none;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* =========================
+   CALCULADORA
+========================= */
+
+#resultadoTotal,
+#resultadoPessoa {
+    color: #198754;
+    font-weight: bold;
+}
+
+/* =========================
+   FORMULÁRIO
+========================= */
+
+.form-control:focus {
+    box-shadow: none;
+    border-color: #0d6efd;
+}
+
+/* =========================
+   BOTÕES
+========================= */
+
+.btn {
+    border-radius: 8px;
+}
+
+/* =========================
+   ACCORDION
+========================= */
+
+.accordion-button:not(.collapsed) {
+    background-color: #e7f1ff;
+    color: #0d6efd;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    margin-top: auto;
+}
+
+/* =========================
+   RESPONSIVIDADE
+========================= */
+
+@media (max-width: 768px) {
+
+    .display-4 {
+        font-size: 2rem;
+    }
+
+    .display-5 {
+        font-size: 1.8rem;
+    }
+
+}
+

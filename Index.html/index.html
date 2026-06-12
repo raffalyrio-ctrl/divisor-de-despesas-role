@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Divisor de despesas de rolês. Calcule rapidamente quanto cada pessoa deve pagar incluindo a gorjeta.">
+
+    <title>Divisor de Despesas de Rolês</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+
+            <div class="container">
+
+                <a class="navbar-brand" href="index.html">
+                    Divisor de Rolês
+                </a>
+
+                <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menuNavbar">
+
+                    <span class="navbar-toggler-icon"></span>
+
+                </button>
+
+                <div class="collapse navbar-collapse" id="menuNavbar">
+
+                    <ul class="navbar-nav ms-auto">
+
+                        <li class="nav-item">
+                            <a class="nav-link active" href="index.html">
+                                Home
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="sobre.html">
+                                Sobre
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="contato.html">
+                                Contato
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="container text-center py-5">
+
+            <h1 class="display-4 fw-bold">
+                Divisor de Despesas de Rolês
+            </h1>
+
+            <p class="lead">
+                Descubra rapidamente quanto cada pessoa deve pagar,
+                incluindo a gorjeta.
+            </p>
+
+            <button class="btn btn-primary"
+                data-bs-toggle="modal"
+                data-bs-target="#modalInfo">
+
+                Saiba Mais
+
+            </button>
+
+        </section>
+
+        <!-- CALCULADORA -->
+        <section class="container mb-5">
+
+            <div class="row justify-content-center">
+
+                <div class="col-12 col-md-8 col-lg-6">
+
+                    <div class="card shadow">
+
+                        <div class="card-body">
+
+                            <h2 class="text-center mb-4">
+                                Calculadora de Despesas
+                            </h2>
+
+                            <div class="mb-3">
+
+                                <label for="valorConta" class="form-label">
+                                    Valor Total da Conta (R$)
+                                </label>
+
+                                <input
+                                    type="number"
+                                    id="valorConta"
+                                    class="form-control"
+                                    placeholder="Ex: 100">
+
+                            </div>
+
+                            <div class="mb-3">
+
+                                <label for="numeroPessoas" class="form-label">
+                                    Número de Pessoas
+                                </label>
+
+                                <input
+                                    type="number"
+                                    id="numeroPessoas"
+                                    class="form-control"
+                                    placeholder="Ex: 4">
+
+                            </div>
+
+                            <div class="mb-3">
+
+                                <label for="gorjeta" class="form-label">
+                                    Gorjeta (%)
+                                </label>
+
+                                <input
+                                    type="number"
+                                    id="gorjeta"
+                                    class="form-control"
+                                    placeholder="Ex: 10">
+
+                            </div>
+
+                            <div class="d-grid">
+
+                                <button
+                                    type="button"
+                                    class="btn btn-success"
+                                    onclick="calcularDivisao()">
+
+                                    Calcular
+
+                                </button>
+
+                            </div>
+
+                            <div class="mt-4 text-center">
+
+                                <h4 id="resultadoTotal"></h4>
+
+                                <h4 id="resultadoPessoa"></h4>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CARDS -->
+        <section class="container mb-5">
+
+            <div class="row">
+
+                <div class="col-md-4 mb-3">
+
+                    <div class="card h-100">
+
+                        <div class="card-body">
+
+                            <h2 class="h4">Simples</h2>
+
+                            <p>
+                                Informe os valores e obtenha o resultado em segundos.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-4 mb-3">
+
+                    <div class="card h-100">
+
+                        <div class="card-body">
+
+                            <h2 class="h4">Gratuito</h2>
+
+                            <p>
+                                Utilize a ferramenta sem custos para dividir contas.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-4 mb-3">
+
+                    <div class="card h-100">
+
+                        <div class="card-body">
+
+                            <h2 class="h4">Responsivo</h2>
+
+                            <p>
+                                Funciona em celulares, tablets e computadores.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- MODAL -->
+    <div class="modal fade" id="modalInfo" tabindex="-1">
+
+        <div class="modal-dialog">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+
+                    <h2 class="modal-title h5">
+                        Como Funciona?
+                    </h2>
+
+                    <button
+                        type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal">
+                    </button>
+
+                </div>
+
+                <div class="modal-body">
+
+                    O sistema soma a gorjeta ao valor total da conta
+                    e divide igualmente entre todos os participantes.
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer class="bg-dark text-white text-center py-3">
+
+        <p class="mb-0">
+            © 2026 - Divisor de Despesas de Rolês
+        </p>
+
+    </footer>
+
+    <!-- Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JavaScript da Calculadora -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
+
